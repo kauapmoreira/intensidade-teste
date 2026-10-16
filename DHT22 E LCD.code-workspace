@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../DHT22 E LCD"
+		},
+		{
+			"name": "dht dados",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
